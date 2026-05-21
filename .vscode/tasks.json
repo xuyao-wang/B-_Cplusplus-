@@ -1,0 +1,51 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Debug x64",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/s",
+                "/c",
+                "set PATH=& \"E:\\Software\\MicrosoftVS2022\\MSBuild\\Current\\Bin\\MSBuild.exe\" \"${workspaceFolder}\\无人小车项目代码.sln\" /p:Configuration=Debug /p:Platform=x64 /m"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$msCompile",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "Clean Debug x64",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/s",
+                "/c",
+                "set PATH=& \"E:\\Software\\MicrosoftVS2022\\MSBuild\\Current\\Bin\\MSBuild.exe\" \"${workspaceFolder}\\无人小车项目代码.sln\" /t:Clean /p:Configuration=Debug /p:Platform=x64"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$msCompile"
+        },
+        {
+            "label": "Rebuild Debug x64",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/s",
+                "/c",
+                "set PATH=& \"E:\\Software\\MicrosoftVS2022\\MSBuild\\Current\\Bin\\MSBuild.exe\" \"${workspaceFolder}\\无人小车项目代码.sln\" /t:Rebuild /p:Configuration=Debug /p:Platform=x64 /m"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": "$msCompile"
+        }
+    ]
+}

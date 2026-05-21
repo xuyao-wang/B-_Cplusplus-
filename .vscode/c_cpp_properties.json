@@ -1,0 +1,28 @@
+{
+    "version": 4,
+    "configurations": [
+        {
+            "name": "Win32",
+            "compilerPath": "E:\\Software\\MicrosoftVS2022\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+            "intelliSenseMode": "windows-msvc-x64",
+            "cppStandard": "c++17",
+            "cStandard": "c17",
+            "includePath": [
+                "${workspaceFolder}",
+                "E:\\Software\\MicrosoftVS2022\\VC\\Auxiliary\\VS\\include",
+                "E:\\Software\\MicrosoftVS2022\\VC\\Tools\\MSVC\\14.43.34808\\include",
+                "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt",
+                "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\shared",
+                "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um",
+                "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\winrt",
+                "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\cppwinrt"
+            ],
+            "defines": [
+                "_DEBUG",
+                "_CONSOLE",
+                "_UNICODE",
+                "UNICODE"
+            ]
+        }
+    ]
+}

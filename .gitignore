@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# Build outputs
+*.exe
+*.ilk
+*.obj
+*.pdb
+*.idb
+*.ipch
+*.tlog
+*.lastbuildstate
+*.log
+
+# OS/editor noise
+.claude/
+CLAUDE.md
+Thumbs.db
+Desktop.ini
+*.tmp
